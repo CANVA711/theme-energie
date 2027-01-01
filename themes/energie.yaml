@@ -1,0 +1,10 @@
+Energie couleurs:
+  energy-grid-consumption-color-0: "#43A047"
+  energy-grid-consumption-color-1: "#FB8C00"
+  modes:
+    light:
+      energy-grid-consumption-color-0: "#43A047"
+      energy-grid-consumption-color-1: "#FB8C00"
+    dark:
+      energy-grid-consumption-color-0: "#43A047"
+      energy-grid-consumption-color-1: "#FB8C00"
